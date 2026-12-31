@@ -380,3 +380,9 @@ app/src/main/
 │   └── anim/                        # 启动动画
 └── AndroidManifest.xml
 ```
+
+## 许可证
+
+- 本项目以 [Mozilla Public License 2.0](LICENSE)（MPL-2.0）协议开源，与服务端 TVGate 保持一致。
+- 内嵌的 TVGate 服务端二进制同样以 MPL-2.0 授权。
+- 历史许可变更说明：项目曾于 2026-12-20 至 2026-12-29 期间使用 MITNC-1.0/1.1；相关历史快照仍按当时许可授权，自本次回退起恢复 MPL-2.0。
